@@ -46,7 +46,7 @@ char letterGrade(float finalGrade){
 }
 
 void displayReport(float quiz, float exam, float finalGrade, char letterGrade){
-    printf("\n--- Grade Report ---\n");
+    printf("\n---- Grade Report ----\n");
     printf("\nQuiz Score: %.2f\n", quiz);
     printf("Exam Score: %.2f\n", exam);
     printf("Final Grade: %.2f\n", finalGrade);
